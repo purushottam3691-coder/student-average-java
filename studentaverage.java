@@ -2,7 +2,7 @@ import java.util.*;
 
 public class StudentAverage {
     public static void main(String[] args) {
-	System.out.println("Welcome to the Student Average Calculator!");
+	System.out.println("Welcome to the Student Average Calculator! Program updated.");
         Scanner sc = new Scanner(System.in);
         Map<String, Double> students = new HashMap<>();
 
@@ -36,4 +36,5 @@ public class StudentAverage {
 
         sc.close();
     }
+
 }
